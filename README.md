@@ -73,6 +73,12 @@ Headless pipeline test (no GUI/microphone needed — great for CI):
 SayTo.exe --selftest path\to\file.wav --lang en
 ```
 
+Run the offline model-download identity regression checks (no models or network required):
+
+```powershell
+dotnet run --project tests/ModelDownloadRegression
+```
+
 ## Project layout
 
 ```

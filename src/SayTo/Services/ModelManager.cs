@@ -31,7 +31,7 @@ public sealed class ModelManager
     public async Task EnsureDownloadedAsync(SpeechModel model,
         IProgress<DownloadProgress> progress, CancellationToken ct)
     {
-        if (ModelCatalog.IsInstalled(model.Lang)) return;
+        if (ModelCatalog.IsIdInstalled(model.Id)) return;
 
         var baseDir = ModelCatalog.BaseDir;
         Directory.CreateDirectory(baseDir);
